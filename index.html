@@ -1,175 +1,150 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
   <title>OmniFood</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<!-- HERO -->
-<header id="home" class="hero">
+<!-- HEADER -->
+<header class="hero" id="home">
+
   <nav class="nav">
+
     <img src="assets/logo.png" class="logo">
 
-    <ul>
-      <li><a href="#home">FOOD DELIVERY</a></li>
-      <li><a href="#steps">HOW IT WORKS</a></li>
-      <li><a href="#cities">OUR CITIES</a></li>
-      <li><a href="#pricing">SIGN UP</a></li>
+    <!-- hamburger -->
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-icon">☰</label>
+
+    <!-- navigation -->
+    <ul class="nav-links">
+      <li><a href="#home">Food Delivery</a></li>
+      <li><a href="#steps">How it works</a></li>
+      <li><a href="#cities">Our Cities</a></li>
+      <li><a href="#pricing">Sign Up</a></li>
     </ul>
+
   </nav>
 
-  <div class="hero-box">
-    <h1>GOODBYE JUNK FOOD<br>HELLO SUPER HEALTHY FOOD</h1>
-    <a href="#" class="btn btn-full">I'm Hungry</a>
-    <a href="#steps" class="btn btn-outline">Show me more</a>
+  <div class="hero-text">
+    <h1>Goodbye junk food<br>Hello super healthy food</h1>
+    <a href="#" class="btn full">I'm Hungry</a>
+    <a href="#steps" class="btn outline">Show me more</a>
   </div>
+
 </header>
 
-<!-- STEPS -->
-<section id="steps" class="steps-section">
+
+<!-- HOW IT WORKS -->
+<section id="steps" class="steps">
+
   <h2>HOW IT WORKS - SIMPLE AS 1, 2, 3</h2>
 
   <div class="row">
-    <img src="assets/phone.png" class="phone-img">
 
-    <div class="steps-box">
-      <div class="step"><div class="number">1</div><p>Choose plan that fits best for your need and sign-up today</p></div>
-      <div class="step"><div class="number">2</div><p>Pay for the plan and download the app</p></div>
-      <div class="step"><div class="number">3</div><p>You are done start ordering!!</p></div>
+    <img src="assets/phone.png" class="phone">
 
-      <div class="stores">
-        <img src="assets/google-play.png">
-        <img src="assets/app-store.png">
+    <div class="step-box">
+
+      <div class="step">
+        <div class="num">1</div>
+        <p>Choose plan and sign up</p>
       </div>
+
+      <div class="step">
+        <div class="num">2</div>
+        <p>Pay and download the app</p>
+      </div>
+
+      <div class="step">
+        <div class="num">3</div>
+        <p>Start ordering food</p>
+      </div>
+
     </div>
+
   </div>
+
 </section>
 
-<!-- CITIES -->
-<section id="cities" class="cities">
-  <h2>WE'RE CURRENTLY IN THESE CITIES</h2>
 
-  <div class="city-row">
+<!-- CITIES -->
+<section id="cities">
+
+  <h2>OUR CITIES</h2>
+
+  <div class="row">
+
     <div class="city">
       <img src="assets/lisbon.jpg">
-      <h3>LISBON</h3>
-      <p>1600+ Happy Eaters</p>
-      <p>50+ Chefs</p>
-      <p>@omnifood_lx</p>
+      <p>Lisbon</p>
     </div>
 
     <div class="city">
       <img src="assets/london.jpg">
-      <h3>LONDON</h3>
-      <p>1600+ Happy Eaters</p>
-      <p>50+ Chefs</p>
-      <p>@omnifood_ldn</p>
+      <p>London</p>
     </div>
 
     <div class="city">
       <img src="assets/berlin.jpg">
-      <h3>BERLIN</h3>
-      <p>1400+ Happy Eaters</p>
-      <p>70+ Chefs</p>
-      <p>@omnifood_br</p>
+      <p>Berlin</p>
     </div>
 
     <div class="city">
       <img src="assets/sanfran.jpg">
-      <h3>SAN FRANCISCO</h3>
-      <p>1800+ Happy Eaters</p>
-      <p>50+ Chefs</p>
-      <p>@omnifood_sf</p>
+      <p>San Francisco</p>
     </div>
+
   </div>
+
 </section>
 
-<!-- TESTIMONIALS -->
-<section class="testimonials">
-  <h2>OUR CUSTOMER CAN'T LIVE WITHOUT US</h2>
-
-  <div class="testimonial-row">
-    <div class="testimonial">
-      <p class="quote">Omnifood is awesome! I couldn't live without it.</p>
-      <div class="user"><img src="assets/user1.jpg"><span>Alberto Duncan</span></div>
-    </div>
-
-    <div class="testimonial">
-      <p class="quote">Healthy meals delivered fast. Best service!</p>
-      <div class="user"><img src="assets/user2.jpg"><span>Joana Silva</span></div>
-    </div>
-
-    <div class="testimonial">
-      <p class="quote">Amazing food delivery experience!</p>
-      <div class="user"><img src="assets/user3.jpg"><span>Milton Chapman</span></div>
-    </div>
-  </div>
-</section>
 
 <!-- PRICING -->
 <section id="pricing" class="pricing">
-  <h2>START EATING HEALTHY TODAY</h2>
 
-  <div class="pricing-row">
+  <h2>PRICING</h2>
+
+  <div class="row">
 
     <div class="card">
-      <h3>PREMIUM</h3>
-      <h4>$399 <span>/ month</span></h4>
+      <h3>Premium</h3>
+      <p>$399/month</p>
       <ul>
-        <li>✔ 1 meal every day</li>
-        <li>✔ Order 24/7</li>
-        <li>✔ Free delivery</li>
+        <li>1 meal daily</li>
+        <li>Free delivery</li>
       </ul>
-      <a href="#" class="btn btn-full">Sign up</a>
-    </div>
-
-    <div class="card highlight">
-      <h3>PRO</h3>
-      <h4>$199 <span>/ month</span></h4>
-      <ul>
-        <li>✔ 1 meal in 10</li>
-        <li>✔ Order 24/7</li>
-        <li>✔ Free delivery</li>
-      </ul>
-      <a href="#" class="btn btn-outline">Sign up</a>
     </div>
 
     <div class="card">
-      <h3>STARTER</h3>
-      <h4>$19 <span>/ meal</span></h4>
+      <h3>Pro</h3>
+      <p>$199/month</p>
       <ul>
-        <li>✔ 1 meal</li>
-        <li>✔ Order 24/7</li>
-        <li>✖ Free delivery</li>
+        <li>10 meals</li>
+        <li>Free delivery</li>
       </ul>
-      <a href="#" class="btn btn-outline">Sign up</a>
+    </div>
+
+    <div class="card">
+      <h3>Starter</h3>
+      <p>$19/meal</p>
+      <ul>
+        <li>1 meal</li>
+      </ul>
     </div>
 
   </div>
+
 </section>
 
+
 <!-- FOOTER -->
-<footer class="footer">
-  <div class="footer-top">
-    <ul class="footer-links">
-      <li><a href="#">About us</a></li>
-      <li><a href="#">Blog</a></li>
-      <li><a href="#">Press</a></li>
-      <li><a href="#">iOS App</a></li>
-      <li><a href="#">Android App</a></li>
-    </ul>
+<footer>
 
-    <div class="social-icons">
-      <a href="#">F</a>
-      <a href="#">T</a>
-      <a href="#">G</a>
-      <a href="#">I</a>
-    </div>
-  </div>
+  <p>© OmniFood Project</p>
 
-  <p class="copyright">Copyright © 2025 by Omnifood</p>
 </footer>
 
 </body>

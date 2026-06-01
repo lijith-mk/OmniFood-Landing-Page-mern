@@ -1,220 +1,132 @@
+/* basic reset */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: sans-serif;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
-/* HERO */
+/* HERO SECTION */
 .hero {
   height: 100vh;
-  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.3)), url('assets/hero.jpg');
+  background: url('assets/hero.jpg');
   background-size: cover;
-  background-position: center;
   color: white;
-  position: relative;
 }
 
+/* NAVBAR */
 .nav {
   display: flex;
   justify-content: space-between;
-  padding: 30px 80px;
+  padding: 20px;
 }
 
-.logo {
-  width: 60px;
-}
-
-.nav ul {
-  display: flex;
-  gap: 30px;
-  list-style: none;
-}
-
-.nav a {
-  color: white;
-  text-decoration: none;
-}
-
-.hero-box {
-  position: absolute;
-  top: 50%;
-  left: 80px;
-  transform: translateY(-50%);
-}
-
-.hero-box h1 {
-  font-size: 50px;
-  margin-bottom: 20px;
-}
-
-.btn {
-  padding: 10px 25px;
-  border-radius: 25px;
-  text-decoration: none;
-  margin-right: 10px;
-}
-
-.btn-full {
-  background: #e67e22;
-  color: white;
-}
-
-.btn-outline {
-  border: 2px solid #e67e22;
-  color: #e67e22;
-}
-
-/* SECTIONS */
-section {
-  padding: 60px 0;
-  text-align: center;
-}
-
-h2::after {
-  content: "";
-  width: 60px;
-  height: 2px;
-  background: #e67e22;
-  display: block;
-  margin: 10px auto;
-}
-
-/* ROW */
-.row, .city-row, .testimonial-row, .pricing-row {
-  display: flex;
-  justify-content: center;
-  gap: 30px;
-  align-items: center;
-  max-width: 1100px;
-  margin: auto;
-}
-
-/* STEPS */
-.steps-section { background: #f4f4f4; }
-
-.phone-img { width: 250px; }
-
-.step {
-  display: flex;
-  margin: 20px 0;
-  text-align: left;
-}
-
-.number {
-  border: 2px solid #e67e22;
-  border-radius: 50%;
-  padding: 10px;
-  margin-right: 10px;
-}
-
-/* CITIES */
-.city {
-  width: 220px;
-  text-align: left;
-}
-
-.city img {
-  width: 100%;
-}
-
-/* TESTIMONIALS */
-.testimonials {
-  background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), url('assets/test-bg.jpg');
-  background-size: cover;
-  color: white;
-}
-
-.testimonial {
-  width: 300px;
-  text-align: left;
-}
-
-.quote {
-  font-size: 16px;
-  line-height: 1.6;
-}
-
-.quote::before {
-  content: "“";
-  font-size: 40px;
-}
-
-.user {
-  display: flex;
-  gap: 10px;
-}
-
-.user img {
-  width: 40px;
-  border-radius: 50%;
-}
-
-/* PRICING */
-.pricing { background: #f4f4f4; }
-
-.card {
-  background: white;
-  padding: 25px;
-  width: 260px;
-  border-radius: 5px;
-  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-}
-
-.highlight {
-  transform: scale(1.05);
-}
-
-.card ul {
-  list-style: none;
-  padding: 0;
-}
-
-.card li {
-  margin-bottom: 10px;
-}
-
-/* FOOTER */
-.footer {
-  background: #333;
-  color: #aaa;
-  padding: 40px 80px;
-}
-
-.footer-top {
-  display: flex;
-  justify-content: space-between;
-}
-
-.footer-links {
+/* nav links */
+.nav-links {
   display: flex;
   gap: 20px;
   list-style: none;
 }
 
-.footer a {
-  color: #aaa;
+/* hero text */
+.hero-text {
+  margin-top: 150px;
+  margin-left: 50px;
+}
+
+/* buttons */
+.btn {
+  padding: 10px;
+  margin-right: 10px;
   text-decoration: none;
 }
 
-/* RESPONSIVE */
-@media (max-width: 834px) {
-  .row, .city-row, .testimonial-row, .pricing-row {
-    flex-wrap: wrap;
-  }
+.full {
+  background: orange;
+  color: white;
 }
 
+.outline {
+  border: 1px solid orange;
+  color: orange;
+}
+
+/* row using flexbox */
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+/* steps */
+.step {
+  display: flex;
+  margin: 10px;
+}
+
+/* circle number */
+.num {
+  border: 1px solid orange;
+  padding: 5px;
+  margin-right: 10px;
+}
+
+/* city images */
+.city img {
+  width: 200px;
+}
+
+/* pricing cards */
+.card {
+  border: 1px solid #ccc;
+  padding: 20px;
+}
+
+/* footer */
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ================= */
+/* RESPONSIVE DESIGN */
+/* ================= */
+
+/* tablet */
+@media (max-width: 834px) {
+
+  .row {
+    flex-wrap: wrap;
+  }
+
+}
+
+/* mobile */
 @media (max-width: 390px) {
-  .nav, .footer-top {
+
+  /* hamburger visible */
+  .menu-icon {
+    display: block;
+    font-size: 25px;
+  }
+
+  /* hide nav initially */
+  .nav-links {
+    display: none;
+    flex-direction: column;
+  }
+
+  /* toggle menu */
+  #menu-toggle:checked + .menu-icon + .nav-links {
+    display: flex;
+  }
+
+  /* stack layout */
+  .row {
     flex-direction: column;
     align-items: center;
   }
 
-  .row, .city-row, .testimonial-row, .pricing-row {
-    flex-direction: column;
-  }
 }
